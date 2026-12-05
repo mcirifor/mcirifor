@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 700">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#dcfce7"/></linearGradient></defs>
+<rect width="920" height="700" rx="44" fill="url(#bg)"/>
+<circle cx="730" cy="120" r="150" fill="#16a34a" opacity=".10"/>
+<rect y="520" width="920" height="180" fill="#e5e7eb"/>
+<path d="M0 600 H920" stroke="#fff" stroke-width="10" stroke-dasharray="80 35"/>
+<g transform="translate(85 205)">
+<path d="M120 220 Q155 135 255 105 H500 Q570 115 640 200 L710 220 Q755 230 765 280 V315 H80 V278 Q90 240 120 220Z" fill="#16a34a"/>
+<path d="M270 126 H470 Q530 130 585 198 H195 Q220 150 270 126Z" fill="#eafaf0"/>
+<path d="M282 139 H373 V195 H218 Q240 153 282 139Z" fill="#0f172a" opacity=".78"/>
+<path d="M388 139 H465 Q508 143 555 195 H388Z" fill="#0f172a" opacity=".78"/>
+<rect x="120" y="242" width="530" height="20" rx="10" fill="#fff" opacity=".5"/>
+<circle cx="210" cy="315" r="66" fill="#111827"/><circle cx="210" cy="315" r="33" fill="#d1d5db"/>
+<circle cx="625" cy="315" r="66" fill="#111827"/><circle cx="625" cy="315" r="33" fill="#d1d5db"/>
+</g>
+<text x="60" y="92" font-family="Arial" font-size="36" font-weight="700" fill="#0f172a">mcirifor Auto</text>
+</svg>

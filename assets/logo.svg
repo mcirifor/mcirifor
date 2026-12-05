@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="110" viewBox="0 0 620 110">
+<g transform="translate(8 12)">
+<rect width="86" height="86" rx="22" fill="#0f172a"/>
+<path d="M17 53 Q25 38 43 33 H61 Q67 36 74 49 L78 54 V66 H10 V56 Z" fill="#22c55e"/>
+<circle cx="24" cy="66" r="9" fill="#fff"/><circle cx="64" cy="66" r="9" fill="#fff"/>
+</g>
+<text x="115" y="57" font-family="Arial" font-size="38" font-weight="700" fill="#0f172a">mcirifor</text>
+<text x="117" y="84" font-family="Arial" font-size="16" font-weight="700" letter-spacing="6" fill="#16a34a">AUTO</text>
+</svg>

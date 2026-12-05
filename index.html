@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="mcirifor Auto - modern vehicle sales, new and pre-owned cars, SUVs, trucks, buyer assistance, trade-in information and financing guidance.">
+<title>mcirifor Auto | Vehicle Sales</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">New & pre-owned vehicles · SUVs · Trucks · Trade-in guidance · Test drive requests</div>
+
+<header class="header">
+  <div class="container nav">
+    <button id="menuBtn" class="menu-btn">☰</button>
+    <a href="#home" class="brand"><img src="assets/logo.svg" alt="mcirifor Auto"></a>
+    <nav id="navMenu">
+      <a href="#inventory">Inventory</a>
+      <a href="#services">Services</a>
+      <a href="#finance">Payment Estimator</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Request a Test Drive</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">MODERN VEHICLE SALES</span>
+      <h1>Find the right vehicle with a cleaner buying experience.</h1>
+      <p>mcirifor Auto presents vehicle categories, specifications, pricing, trade-in information, financing guidance, and test drive inquiries in a professional white-and-green experience.</p>
+      <div class="hero-actions">
+        <a href="#inventory" class="btn primary">Browse Inventory</a>
+        <a href="#contact" class="btn secondary">Request a Test Drive</a>
+      </div>
+      <div class="hero-benefits"><span>Clear listings</span><span>Buyer support</span><span>Simple inquiries</span></div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/hero.svg" alt="Modern vehicle illustration">
+      <div class="hero-card">
+        <span>Featured Vehicle</span>
+        <strong>Nova X7</strong>
+        <em>$38,900*</em>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="category-strip">
+  <div class="container">
+    <span>SUVs</span><span>Sedans</span><span>Trucks</span><span>Hybrid & Electric</span>
+  </div>
+</section>
+
+<section class="section" id="inventory">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">VEHICLE INVENTORY</span><h2>Explore vehicle concepts and compare options.</h2></div>
+      <p>All vehicles, prices, mileage, and specifications on this demo website are sample content. Replace them with verified inventory before commercial use.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="SUV">SUV</button>
+        <button class="filter" data-filter="Sedan">Sedan</button>
+        <button class="filter" data-filter="Truck">Truck</button>
+        <button class="filter" data-filter="Electric">Electric</button>
+        <button class="filter" data-filter="Hybrid">Hybrid</button>
+      </div>
+      <select id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="name">Name: A-Z</option>
+      </select>
+    </div>
+
+    <div id="carGrid" class="car-grid"></div>
+    <div id="emptyState" class="empty-state">No matching vehicles found.</div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head centered">
+      <div><span class="eyebrow">OUR SERVICES</span><h2>Support for every step of the vehicle search.</h2></div>
+    </div>
+    <div class="service-grid">
+      <article><span>01</span><h3>Vehicle Sales</h3><p>Professional presentation of new, pre-owned, SUV, sedan, truck, hybrid, electric, and specialty vehicles.</p></article>
+      <article><span>02</span><h3>Buyer Assistance</h3><p>Organized information to help compare specifications, categories, condition, mileage, and pricing.</p></article>
+      <article><span>03</span><h3>Trade-In Information</h3><p>A simple place to collect make, model, year, mileage, and condition details for later evaluation.</p></article>
+      <article><span>04</span><h3>Test Drive Requests</h3><p>Professional inquiry flow for customers interested in scheduling a vehicle viewing or test drive.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="finance" id="finance">
+  <div class="container finance-grid">
+    <div>
+      <span class="eyebrow light">PAYMENT ESTIMATOR</span>
+      <h2>Estimate a monthly vehicle payment.</h2>
+      <p>This calculator is for illustration only and is not a financing offer, approval, or guaranteed payment.</p>
+      <div class="estimate-box">
+        <span>Estimated Monthly Payment</span>
+        <strong id="paymentResult">$0</strong>
+        <small>Principal + estimated interest only</small>
+      </div>
+    </div>
+    <form id="financeForm" class="finance-form">
+      <label>Vehicle price <input id="priceInput" type="number" min="0" value="38900"></label>
+      <label>Down payment <input id="downInput" type="number" min="0" value="5000"></label>
+      <label>APR (%) <input id="aprInput" type="number" min="0" step="0.1" value="6.5"></label>
+      <label>Term <select id="termInput"><option value="36">36 months</option><option value="48">48 months</option><option value="60" selected>60 months</option><option value="72">72 months</option></select></label>
+      <button type="submit" class="btn bright full">Calculate Estimate</button>
+      <p class="fine light-text">Taxes, registration, insurance, fees, trade-in value, lender requirements, and other charges are not included.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section process-section">
+  <div class="container">
+    <div class="section-head centered">
+      <div><span class="eyebrow">BUYING PROCESS</span><h2>Simple, clear, and buyer-focused.</h2></div>
+    </div>
+    <div class="process-grid">
+      <article><span>01</span><h3>Browse Inventory</h3><p>Review category, model year, mileage, engine, transmission, drivetrain, and asking price.</p></article>
+      <article><span>02</span><h3>Compare Vehicles</h3><p>Use clear specifications and vehicle details to narrow down the options that fit your needs.</p></article>
+      <article><span>03</span><h3>Request a Test Drive</h3><p>Submit an inquiry for the vehicle you want to inspect or test drive.</p></article>
+      <article><span>04</span><h3>Verify Before Purchase</h3><p>Confirm VIN, title, history, condition, mileage, taxes, registration, insurance, and financing terms.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-head"><div><span class="eyebrow">FAQ</span><h2>Vehicle buying questions.</h2></div></div>
+    <div class="faq-list">
+      <details><summary>Are these vehicles real inventory?</summary><p>No. The vehicles, model names, prices, mileage, and specifications are demo content created for the website design.</p></details>
+      <details><summary>Can I publish this on GitHub Pages?</summary><p>Yes. The website is static and the ZIP places index.html directly at the root.</p></details>
+      <details><summary>Does the calculator provide financing approval?</summary><p>No. It only provides a mathematical payment estimate based on the values entered.</p></details>
+      <details><summary>Can I replace the demo vehicles with real listings?</summary><p>Yes. Replace the demo content and local illustrations with verified vehicle information and images you are authorized to use.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow light">VEHICLE INQUIRIES</span>
+      <h2>Request information or a test drive.</h2>
+      <p>Use this demo form for vehicle questions, test drive requests, trade-in inquiries, financing questions, or general sales support.</p>
+    </div>
+    <form id="contactForm">
+      <input required placeholder="Name">
+      <input type="email" required placeholder="Email">
+      <select><option>Vehicle information</option><option>Test drive request</option><option>Trade-in information</option><option>Financing question</option></select>
+      <textarea rows="5" placeholder="Tell us which vehicle or service interests you."></textarea>
+      <button class="btn bright full" type="submit">Send Demo Inquiry</button>
+      <p class="fine">Demo form only. Connect your official secure inquiry workflow before commercial use.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><img src="assets/logo.svg" class="footer-logo" alt="mcirifor Auto"><p>Vehicle sales, buyer assistance, trade-in information, financing guidance, and test drive inquiries.</p></div>
+    <div><strong>Explore</strong><a href="#inventory">Inventory</a><a href="#services">Services</a><a href="#finance">Payment Estimator</a></div>
+    <div><strong>Company</strong><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#home">Back to Top</a></div>
+  </div>
+  <div class="container footer-bottom">© 2026 mcirifor Auto · Demo automotive website</div>
+</footer>
+
+<div id="modal" class="modal">
+  <div class="modal-card">
+    <button id="modalClose">×</button>
+    <img id="modalImage" alt="">
+    <div class="modal-copy">
+      <span id="modalCategory" class="eyebrow"></span>
+      <h2 id="modalName"></h2>
+      <div class="modal-meta"><strong id="modalPrice"></strong><span id="modalYear"></span><span id="modalMileage"></span></div>
+      <div class="spec-list"><span id="modalEngine"></span><span id="modalTransmission"></span><span id="modalDrivetrain"></span></div>
+      <p id="modalDesc"></p>
+      <a href="#contact" id="modalContact" class="btn primary full">Request This Vehicle</a>
+    </div>
+  </div>
+</div>
+<div id="overlay" class="overlay"></div>
+<script src="script.js"></script>
+</body>
+</html>
